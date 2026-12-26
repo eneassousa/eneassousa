@@ -1,49 +1,37 @@
-<div align="center">
-  <!-- Substitua pelo seu banner customizado em ./assets/banner.svg ou .png -->
-  <img src="./assets/banner.svg" alt="Enéas Monteiro Sousa" width="100%" />
-</div>
+# Enéas Monteiro Sousa
 
-<br/>
+**Mestrando em Ciência da Computação (UFPA) · Analista de Dados Sênior & Full-Stack Developer**  
+Belém, PA — Brasil · LIIS (Laboratório de Inteligência em Sistemas) & LPO (Laboratório de Pesquisa Operacional)
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://orcid.org/SEU-ORCID"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
-  <a href="http://lattes.cnpq.br/SEU-LATTES"><img src="https://img.shields.io/badge/Lattes-1E3A8A?style=for-the-badge&logo=academia&logoColor=white" /></a>
+<p>
+  <a href="https://www.linkedin.com/in/eneassousa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://orcid.org/0000-0002-4834-2902"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+  <a href="https://busca-cv-lattes.cnpq.br/curriculo/4371138007324072"><img src="https://img.shields.io/badge/Lattes-1E3A8A?style=for-the-badge&logo=academia&logoColor=white" /></a>
   <a href="mailto:eneas.sousa@icen.ufpa.br"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</div>
+</p>
 
-<br/>
-
-Mestrando em Ciência da Computação pela **Universidade Federal do Pará (UFPA)**, membro dos laboratórios **LIIS** e **LPO**, e Analista de Dados Sênior / Desenvolvedor Full-Stack na **Kronos Tecnologia**. Atuo na interseção entre **Engenharia de Software**, **Ciência de Dados**, **Inteligência Computacional** e **Modelagem de Decisão Multicritério (MCDA)** aplicados a problemas corporativos e desafios socioambientais na Amazônia.
+Atuo na interseção entre **Engenharia de Software**, **Ciência de Dados**, **Inteligência Computacional** e **Modelagem de Decisão Multicritério (MCDA)**, desenvolvendo sistemas corporativos escaláveis na **Kronos Tecnologia** e pesquisas aplicadas a desafios socioambientais e de saúde pública na Amazônia.
 
 ---
 
-### Projeto em Destaque — Pesquisa de Mestrado (PPGCOMP / UFPA)
+### Pesquisa em Destaque — Mestrado (PPGCOMP / UFPA)
 
-<div align="center">
-  <img src="./assets/destaque-queimadas.png" alt="Framework Preditivo e Multicritério para Queimadas no Pará" width="100%" />
-</div>
-
-<br/>
-
-**Arquitetura Preditiva Híbrida e Modelagem Multicritério para Priorização de Resposta a Queimadas no Pará**
-
-Framework reprodutível baseado em dados abertos e geoespaciais (VIIRS, PRODES, DETER, MapBiomas e ERA5-Land) que integra previsão mensal de focos de calor em grade de 5×5 km com Análise de Decisão Multicritério (AHP e ELECTRE Tri-B) para priorização territorial nos 144 municípios do Pará.
+> **Arquitetura Preditiva Híbrida e Modelagem Multicritério para Priorização de Resposta a Queimadas no Estado do Pará**  
+> Framework reprodutível baseado em dados abertos e geoespaciais (VIIRS, PRODES, DETER, MapBiomas e ERA5-Land) que integra previsão mensal de focos de calor em grade de 5×5 km com Análise de Decisão Multicritério (AHP e ELECTRE Tri-B) para priorização territorial nos 144 municípios do Pará.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
-![PyTorch](https://img.shields.io/badge/ConvLSTM-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![ConvLSTM](https://img.shields.io/badge/ConvLSTM-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square)
 ![MCDA](https://img.shields.io/badge/AHP%20%7C%20ELECTRE%20Tri--B-0F172A?style=flat-square)
 
 ---
 
-### Pesquisa & Ciência de Dados
+### Pesquisa & Publicações
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/liis-vigilancia.png" alt="Plataforma LIIS/UFPA" width="100%" />
       <h4>Plataforma de Vigilância Epidemiológica e Climática (LIIS/UFPA)</h4>
       <p>Dashboard interativo com IA integrando dados do SINAN, INMET, NASA POWER, NOAA (El Niño) e IBGE para monitoramento socioambiental e vigilância de tuberculose.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -51,9 +39,8 @@ Framework reprodutível baseado em dados abertos e geoespaciais (VIIRS, PRODES, 
       <img src="https://img.shields.io/badge/MapLibre-396CB2?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/wcama-2026.png" alt="Artigo WCAMA 2026" width="100%" />
       <h4>Classificação de Cenários de Risco de Incêndio (XVII WCAMA / CSBC 2026)</h4>
-      <p>Artigo publicado e apresentado no CSBC 2026 propondo a classificação multicritério de cenários de risco de fogo no Estado do Pará.</p>
+      <p>Artigo publicado e apresentado no CSBC 2026 propondo a classificação multicritério de cenários de risco de fogo no Estado do Pará com dados abertos.</p>
       <img src="https://img.shields.io/badge/MCDA-0F172A?style=flat-square" />
       <img src="https://img.shields.io/badge/Open%20Data-15803D?style=flat-square" />
       <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" />
@@ -68,7 +55,6 @@ Framework reprodutível baseado em dados abertos e geoespaciais (VIIRS, PRODES, 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/ziid-pdv.png" alt="ZiiD ERP e Smart POS" width="100%" />
       <h4>ZiiD — SaaS ERP & Smart POS</h4>
       <p>Plataforma multi-tenant de gestão e PDV para restaurantes com integração a terminais Clover Flex e SafraPay SDK, roteamento iFood e checkout Pix.</p>
       <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
@@ -76,7 +62,6 @@ Framework reprodutível baseado em dados abertos e geoespaciais (VIIRS, PRODES, 
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/mobix-logzan.png" alt="Mobix e Logzan" width="100%" />
       <h4>Mobix & Logzan — Logística e Entregas</h4>
       <p>Ecossistema mobile offline-first para gestão de entregas e montagem integrado ao TOTVS WinThor, SSW e WhatsApp Business Cloud API.</p>
       <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -86,7 +71,6 @@ Framework reprodutível baseado em dados abertos e geoespaciais (VIIRS, PRODES, 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/criterio-saas.png" alt="Criterio SaaS" width="100%" />
       <h4>Criterio — Gestão de Processos Seletivos</h4>
       <p>Plataforma SaaS multi-tenant para gestão de seleções de pós-graduação com registro de software submetido via UNIVERSITEC/UFPA.</p>
       <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
@@ -94,7 +78,6 @@ Framework reprodutível baseado em dados abertos e geoespaciais (VIIRS, PRODES, 
       <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/powerbi-analytics.png" alt="BI e Analytics Corporativo" width="100%" />
       <h4>Business Intelligence & Controladoria</h4>
       <p>Arquitetura de pipelines de dados e dashboards executivos de controladoria financeira, orçamento e varejo em Power BI, DAX e Python.</p>
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
